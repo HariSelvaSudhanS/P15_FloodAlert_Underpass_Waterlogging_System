@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+    <node id="W" type="priority" x="-250.0" y="0.0"/>
+    <node id="WP" type="priority" x="-80.0" y="0.0"/>
+    <node id="C" type="priority" x="0.0" y="0.0"/>
+    <node id="EP" type="priority" x="80.0" y="0.0"/>
+    <node id="E" type="priority" x="250.0" y="0.0"/>
+    <node id="S" type="priority" x="0.0" y="-250.0"/>
+    <node id="SC" type="priority" x="0.0" y="-160.0"/>
+    <node id="NC" type="priority" x="0.0" y="160.0"/>
+    <node id="N" type="priority" x="0.0" y="250.0"/>
+    <node id="SW" type="priority" x="-250.0" y="-250.0"/>
+    <node id="SE" type="priority" x="250.0" y="-250.0"/>
+    <node id="NW" type="priority" x="-250.0" y="250.0"/>
+    <node id="NE" type="priority" x="250.0" y="250.0"/>
+    <node id="SBW" type="priority" x="-80.0" y="-160.0"/>
+    <node id="SBE" type="priority" x="80.0" y="-160.0"/>
+    <node id="NBW" type="priority" x="-80.0" y="160.0"/>
+    <node id="NBE" type="priority" x="80.0" y="160.0"/>
+</nodes>

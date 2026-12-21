@@ -1,0 +1,265 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.964,
+          10.9938
+        ]
+      },
+      "properties": {
+        "spot_id": "F01",
+        "name": "Lanka Corner underpass",
+        "risk": 5,
+        "risk_label": "Very High Risk",
+        "reason": "Railway sub-way below road level near Coimbatore Junction; reported to flood within ~25 min of 50 mm rain; two deaths at Lanka Corner waterlogging reported Nov 2023; rainwater from Trichy Rd/Big Bazaar St/SBI Rd has no storm drain outlet",
+        "type": "underpass",
+        "source": "Times of India 7 Nov 2023; The Hindu 2 Nov 2023",
+        "verification": "News-reported waterlogging location; two deaths reported"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.998,
+          10.9995
+        ]
+      },
+      "properties": {
+        "spot_id": "F02",
+        "name": "Avinashi Road flyover underpass",
+        "risk": 5,
+        "risk_label": "Very High Risk",
+        "reason": "Subway under Avinashi Road flyover repeatedly waterlogged; named among 5-6 sites studied by expert team in 2023; pumps deployed routinely; water from Nanjappa Rd/Addis St and flyover deck drains into subway",
+        "type": "underpass",
+        "source": "Times of India 7 Nov 2023 and 24 Oct 2024",
+        "verification": "News-reported waterlogging location; expert-team study site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9635,
+          11.0025
+        ]
+      },
+      "properties": {
+        "spot_id": "F03",
+        "name": "ARC railway underpass Sivanandha Colony",
+        "risk": 5,
+        "risk_label": "Very High Risk",
+        "reason": "Railway underbridge at Sivanandha Colony/ARC junction; private town bus stuck and passengers evacuated Oct 2024; heavy flow from Mettupalayam Rd, Sivananda Colony Rd and Gandhiji Rd funnels into underpass",
+        "type": "underpass",
+        "source": "The Hindu 13 Oct 2024; Times of India 24 Oct 2024",
+        "verification": "News-reported waterlogging; bus stuck incident Oct 2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.965,
+          11.008
+        ]
+      },
+      "properties": {
+        "spot_id": "F04",
+        "name": "North Coimbatore flyover underpass",
+        "risk": 4,
+        "risk_label": "High Risk",
+        "reason": "Named in corporation expert-study list Nov 2023; subway stagnated for hours in Oct 2024 despite desilting; pumps deployed",
+        "type": "underpass",
+        "source": "Times of India 7 Nov 2023 and 24 Oct 2024",
+        "verification": "News-reported waterlogging location"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.954,
+          10.9945
+        ]
+      },
+      "properties": {
+        "spot_id": "F05",
+        "name": "Kikani School underpass Dr Krishnasamy Mudaliar Road",
+        "risk": 4,
+        "risk_label": "High Risk",
+        "reason": "Rail-overbridge underpass near Kikani School; water from Dr Krishnasamy Mudaliyar Rd and Patel Rd flows toward underpass; high-suction pumps placed routinely",
+        "type": "underpass",
+        "source": "Times of India 7 Nov 2023 and 24 Oct 2024",
+        "verification": "News-reported waterlogging location"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.986,
+          10.9875
+        ]
+      },
+      "properties": {
+        "spot_id": "F06",
+        "name": "Kaleeswara Mill bridge underpass Ramanathapuram",
+        "risk": 4,
+        "risk_label": "High Risk",
+        "reason": "Named in expert-study list Nov 2023 for severe monsoon waterlogging; three motor pumps stationed for monsoon preparedness Jun 2026",
+        "type": "underpass",
+        "source": "Times of India 7 Nov 2023; The Hindu 10 Jun 2026",
+        "verification": "News-reported waterlogging location"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9545,
+          10.991
+        ]
+      },
+      "properties": {
+        "spot_id": "F07",
+        "name": "Shastri Road railway underpass",
+        "risk": 4,
+        "risk_label": "High Risk",
+        "reason": "Railway underpass on Shastri Road listed among critical locations that flooded repeatedly over previous five monsoon seasons (reported May 2024)",
+        "type": "underpass",
+        "source": "The Hindu 16 May 2024",
+        "verification": "News-reported repeated flooding location"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9915,
+          11.0005
+        ]
+      },
+      "properties": {
+        "spot_id": "F08",
+        "name": "Uppilipalayam flyover underpass",
+        "risk": 4,
+        "risk_label": "High Risk",
+        "reason": "Flyover underpass on Avinashi Road corridor; five pumps (12.5-30 HP) plus backup generator stationed for monsoon 2026, indicating recurring stagnation",
+        "type": "underpass",
+        "source": "The Hindu 10 Jun 2026",
+        "verification": "News-reported recurring waterlogging (pump deployment)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.982,
+          11.0085
+        ]
+      },
+      "properties": {
+        "spot_id": "F09",
+        "name": "Kanappa Nagar underpass Sanganoor Road",
+        "risk": 4,
+        "risk_label": "High Risk",
+        "reason": "Railway underpass at Kanappa Nagar near Sanganoor Road reported completely submerged and shut in May 2025 heavy rain",
+        "type": "underpass",
+        "source": "The New Indian Express 19 May 2025",
+        "verification": "News-reported submergence and closure May 2025"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.957,
+          10.9805
+        ]
+      },
+      "properties": {
+        "spot_id": "F10",
+        "name": "Ukkadam flyover low point",
+        "risk": 3,
+        "risk_label": "Medium Risk",
+        "reason": "Ukkadam flyover listed among locations flooded in monsoon seasons; GM Nagar Ukkadam homes inundated Oct 2019 after drains choked; low-lying approach roads near Selvachintamani Tank outflow",
+        "type": "flyover_low_point",
+        "source": "The Hindu 16 May 2024 and 18 Oct 2019",
+        "verification": "News-reported flooding in Ukkadam area"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.005,
+          10.998
+        ]
+      },
+      "properties": {
+        "spot_id": "F11",
+        "name": "Peelamedu junction low point Avinashi Road",
+        "risk": 3,
+        "risk_label": "Medium Risk",
+        "reason": "Peelamedu recorded 168 mm rain 13 Oct 2024 and was among most affected areas; traffic disrupted on Avinashi Road corridor; low point at junction approaches rather than a named subway",
+        "type": "low_point",
+        "source": "The Hindu 13 Oct 2024",
+        "verification": "News-reported severe local flooding"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.008,
+          10.977
+        ]
+      },
+      "properties": {
+        "spot_id": "F12",
+        "name": "Singanallur junction low point Trichy Road",
+        "risk": 3,
+        "risk_label": "Medium Risk",
+        "reason": "Singanallur listed among worst-affected areas in May 2025 torrential rain with knee-deep stagnation reported city-wide; Trichy Road junction approaches are low relative to surrounding arterials, but no named subway death/closure in sources consulted",
+        "type": "low_point",
+        "source": "The New Indian Express 19 May 2025",
+        "verification": "News-reported worst-affected area May 2025"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.968,
+          10.936
+        ]
+      },
+      "properties": {
+        "spot_id": "F13",
+        "name": "Podanur Main Road low point",
+        "risk": 2,
+        "risk_label": "Low Risk",
+        "reason": "Podanur homes reported flooded with sewage Oct 2024 due to drainage-channel blockages; included as a lower-risk comparator low point - no subway-submergence incident in sources consulted, hence risk 2 not 4-5",
+        "type": "low_point",
+        "source": "The Hindu 13 Oct 2024",
+        "verification": "News-reported drainage flooding (weaker underpass-specific evidence)"
+      }
+    }
+  ]
+}
