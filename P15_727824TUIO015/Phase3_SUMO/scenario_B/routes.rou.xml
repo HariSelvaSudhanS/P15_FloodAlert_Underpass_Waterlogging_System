@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Same demand for Scenario A and B. seed=42 splits depart times identically. -->
+<routes>
+    <vType id="car" length="4.5" maxSpeed="16.0" accel="2.6" decel="4.5" sigma="0.5"/>
+    <vType id="bus" length="11.0" maxSpeed="11.0" accel="1.2" decel="3.5" sigma="0.5"/>
+    <!-- Demand scope (controlled comparison): east-west through traffic only -
+         the movement that actually uses the underpass. Cars+buses, seed 42.
+         North-south background traffic is excluded in this schematic: mixing it
+         into the unsignalised grid caused circular gridlock in BOTH scenarios
+         (baseline travel time no longer represented free diversion), which would
+         have undermined the A/B comparison. See README "Limitations". -->
+    <!-- flows sorted by begin time (SUMO ignores out-of-order flows) -->
+    <flow id="car_EW"  type="car" begin="0" end="1500" number="420" from="street_W_WP" to="street_EP_E"/>
+    <flow id="car_WE"  type="car" begin="0" end="1500" number="420" from="street_E_EP" to="street_WP_W"/>
+    <flow id="bus_EW"  type="bus" begin="60" end="1500" number="36"  from="street_W_WP" to="street_EP_E"/>
+    <flow id="bus_WE"  type="bus" begin="60" end="1500" number="36"  from="street_E_EP" to="street_WP_W"/>
+</routes>

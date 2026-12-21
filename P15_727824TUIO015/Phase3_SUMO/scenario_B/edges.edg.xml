@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <edge id="street_W_WP" from="W" to="WP" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_WP_W" from="WP" to="W" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_EP_E" from="EP" to="E" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_E_EP" from="E" to="EP" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_S_SC" from="S" to="SC" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_SC_S" from="SC" to="S" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_SC_C" from="SC" to="C" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_C_SC" from="C" to="SC" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_C_NC" from="C" to="NC" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_NC_C" from="NC" to="C" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_NC_N" from="NC" to="N" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_N_NC" from="N" to="NC" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_SW_S" from="SW" to="S" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_S_SW" from="S" to="SW" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_S_SE" from="S" to="SE" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_SE_S" from="SE" to="S" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_NW_N" from="NW" to="N" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_N_NW" from="N" to="NW" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_N_NE" from="N" to="NE" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_NE_N" from="NE" to="N" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_SW_W" from="SW" to="W" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_W_SW" from="W" to="SW" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_W_NW" from="W" to="NW" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_NW_W" from="NW" to="W" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_SE_E" from="SE" to="E" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_E_SE" from="E" to="SE" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_E_NE" from="E" to="NE" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_NE_E" from="NE" to="E" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_SBW_SC" from="SBW" to="SC" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_SC_SBW" from="SC" to="SBW" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_SC_SBE" from="SC" to="SBE" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_SBE_SC" from="SBE" to="SC" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_NBW_NC" from="NBW" to="NC" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_NC_NBW" from="NC" to="NBW" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_NC_NBE" from="NC" to="NBE" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_NBE_NC" from="NBE" to="NC" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_WP_SBW" from="WP" to="SBW" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_SBW_WP" from="SBW" to="WP" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_EP_SBE" from="EP" to="SBE" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_SBE_EP" from="SBE" to="EP" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_WP_NBW" from="WP" to="NBW" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_NBW_WP" from="NBW" to="WP" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_EP_NBE" from="EP" to="NBE" numLanes="2" speed="13.9" priority="1"/>
+    <edge id="street_NBE_EP" from="NBE" to="EP" numLanes="2" speed="13.9" priority="1"/>
+</edges>

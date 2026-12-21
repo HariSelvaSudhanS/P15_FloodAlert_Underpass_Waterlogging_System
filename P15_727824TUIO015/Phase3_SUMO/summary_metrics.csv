@@ -1,0 +1,6 @@
+metric,A_open,B_closed,difference_B_minus_A,pct_change
+avg_travel_time_s,42.87,95.75,52.88,123.35
+avg_time_loss_s,7.17,34.62,27.45,382.85
+avg_waiting_time_s,0.0,12.27,12.27,
+avg_route_length_m,474.1,781.0,306.9,64.73
+vehicles_completed,912,912,0,0.0
