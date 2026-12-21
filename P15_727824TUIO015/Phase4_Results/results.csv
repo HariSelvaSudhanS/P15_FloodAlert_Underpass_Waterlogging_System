@@ -1,0 +1,30 @@
+section,metric,scenario,value,unit,source_file,notes
+Phase1_logic_test,Test1_DryRoad_final_state,both/simulation,SAFE,state,floodalert_log.csv,host-side Python logic test (not a Wokwi run) - see Phase1 README
+Phase1_logic_test,Test2_Warning20cm_final_state,both/simulation,WARNING,state,floodalert_log.csv,host-side Python logic test (not a Wokwi run) - see Phase1 README
+Phase1_logic_test,Test3_Critical40cm_final_state,both/simulation,CRITICAL,state,floodalert_log.csv,host-side Python logic test (not a Wokwi run) - see Phase1 README
+Phase1_logic_test,Test4_Hysteresis_final_state,both/simulation,SAFE,state,floodalert_log.csv,host-side Python logic test (not a Wokwi run) - see Phase1 README
+Phase1_logic_test,Test5_SensorFailure_final_state,both/simulation,FAULT_FAILSAFE,state,floodalert_log.csv,host-side Python logic test (not a Wokwi run) - see Phase1 README
+Phase1_hysteresis,depth28cm_state,Test4,CRITICAL,state,floodalert_log.csv,barrier must stay closed at 28 cm (above 25 cm reopen)
+Phase1_hysteresis,depth22cm_state,Test4,WARNING,state,floodalert_log.csv,barrier reopened (<=25 cm); WARNING until <15 cm
+Phase2_risk_distribution,risk_5_count,Coimbatore sample,3,spots,flood_spots.csv,spots selected because waterlogging was news-reported; not a city census
+Phase2_risk_distribution,risk_4_count,Coimbatore sample,6,spots,flood_spots.csv,spots selected because waterlogging was news-reported; not a city census
+Phase2_risk_distribution,risk_3_count,Coimbatore sample,3,spots,flood_spots.csv,spots selected because waterlogging was news-reported; not a city census
+Phase2_risk_distribution,risk_2_count,Coimbatore sample,1,spots,flood_spots.csv,spots selected because waterlogging was news-reported; not a city census
+Phase2_risk_distribution,risk_1_count,Coimbatore sample,0,spots,flood_spots.csv,spots selected because waterlogging was news-reported; not a city census
+Phase3_SUMO_A_open,avg_travel_time_s,A,42.87,s,summary_metrics.csv,"executed SUMO 1.29, seed 42, end 1800 s"
+Phase3_SUMO_B_closed,avg_travel_time_s,B,95.75,s,summary_metrics.csv,"executed SUMO 1.29, seed 42, end 1800 s"
+Phase3_SUMO_change,avg_travel_time_s_pct_change,B vs A,123.35,%,summary_metrics.csv,B minus A as % of A
+Phase3_SUMO_A_open,avg_time_loss_s,A,7.17,s,summary_metrics.csv,"executed SUMO 1.29, seed 42, end 1800 s"
+Phase3_SUMO_B_closed,avg_time_loss_s,B,34.62,s,summary_metrics.csv,"executed SUMO 1.29, seed 42, end 1800 s"
+Phase3_SUMO_change,avg_time_loss_s_pct_change,B vs A,382.85,%,summary_metrics.csv,B minus A as % of A
+Phase3_SUMO_A_open,avg_waiting_time_s,A,0.0,s,summary_metrics.csv,"executed SUMO 1.29, seed 42, end 1800 s"
+Phase3_SUMO_B_closed,avg_waiting_time_s,B,12.27,s,summary_metrics.csv,"executed SUMO 1.29, seed 42, end 1800 s"
+Phase3_SUMO_change,avg_waiting_time_s_pct_change,B vs A,n/a (A=0),%,summary_metrics.csv,B minus A as % of A
+Phase3_SUMO_A_open,avg_route_length_m,A,474.1,m,summary_metrics.csv,"executed SUMO 1.29, seed 42, end 1800 s"
+Phase3_SUMO_B_closed,avg_route_length_m,B,781.0,m,summary_metrics.csv,"executed SUMO 1.29, seed 42, end 1800 s"
+Phase3_SUMO_change,avg_route_length_m_pct_change,B vs A,64.73,%,summary_metrics.csv,B minus A as % of A
+Phase3_SUMO_A_open,vehicles_completed,A,912,vehicles,summary_metrics.csv,"executed SUMO 1.29, seed 42, end 1800 s"
+Phase3_SUMO_B_closed,vehicles_completed,B,912,vehicles,summary_metrics.csv,"executed SUMO 1.29, seed 42, end 1800 s"
+Phase3_SUMO_change,vehicles_completed_pct_change,B vs A,0.0,%,summary_metrics.csv,B minus A as % of A
+Cost_estimate,field_unit_total_incl_contingency,per underpass,13662,INR,analysis.py COST_ITEMS,"indicative estimate, not a vendor quotation; excl. civil drainage"
+Cost_estimate,all_13_spots,city sample,177606,INR,analysis.py COST_ITEMS,13 x per-unit total; central monitoring excluded
