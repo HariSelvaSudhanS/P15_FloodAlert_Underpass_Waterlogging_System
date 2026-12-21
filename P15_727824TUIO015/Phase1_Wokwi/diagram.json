@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "author": "HARI SELVA SUDHAN S (727824TUIO015)",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 120,
+      "left": 320,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "sonar1",
+      "top": 40,
+      "left": 60,
+      "attrs": { "distance": "300" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledGreen",
+      "top": 300,
+      "left": 80,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledAmber",
+      "top": 300,
+      "left": 160,
+      "attrs": { "color": "orange" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledRed",
+      "top": 300,
+      "left": 240,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rGreen",
+      "top": 360,
+      "left": 80,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rAmber",
+      "top": 360,
+      "left": 160,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rRed",
+      "top": 360,
+      "left": 240,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo1",
+      "top": 140,
+      "left": 560,
+      "attrs": { "angle": "90", "horn": "single" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buz1",
+      "top": 440,
+      "left": 320,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    ["sonar1:VCC", "uno:5V", "red", ["h0"]],
+    ["sonar1:GND", "uno:GND", "black", ["h0"]],
+    ["sonar1:TRIG", "uno:2", "green", ["h0"]],
+    ["sonar1:ECHO", "uno:3", "yellow", ["h0"]],
+
+    ["ledGreen:A", "uno:4", "green", ["h0"]],
+    ["ledGreen:C", "rGreen:1", "green", ["h0"]],
+    ["rGreen:2", "uno:GND", "black", ["h0"]],
+
+    ["ledAmber:A", "uno:5", "orange", ["h0"]],
+    ["ledAmber:C", "rAmber:1", "orange", ["h0"]],
+    ["rAmber:2", "uno:GND", "black", ["h0"]],
+
+    ["ledRed:A", "uno:6", "red", ["h0"]],
+    ["ledRed:C", "rRed:1", "red", ["h0"]],
+    ["rRed:2", "uno:GND", "black", ["h0"]],
+
+    ["buz1:1", "uno:8", "blue", ["h0"]],
+    ["buz1:2", "uno:GND", "black", ["h0"]],
+
+    ["servo1:PWM", "uno:9", "orange", ["h0"]],
+    ["servo1:V+", "uno:5V", "red", ["h0"]],
+    ["servo1:GND", "uno:GND", "black", ["h0"]]
+  ],
+  "dependencies": {}
+}

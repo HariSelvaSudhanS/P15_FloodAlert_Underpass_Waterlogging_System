@@ -1,0 +1,34 @@
+FloodAlert (P15) - Wokwi project link
+======================================
+Student : HARI SELVA SUDHAN S (727824TUIO015)
+Status  : NOT YET SAVED IN A WOKWI ACCOUNT - no live link is claimed in this repo.
+
+Why: Wokwi projects must be saved under a signed-in Wokwi account, and this
+offline build environment cannot create/login to a Wokwi account for the
+student. Fabricating a project URL would be a false deliverable, so instead
+everything needed to recreate the project in about 5 minutes is supplied:
+sketch.ino + diagram.json in this folder.
+
+Create the real link (D1) as follows:
+  1. Open https://wokwi.com/projects/new/arduino-uno  (sign in free with Google)
+  2. Rename the project to:  FloodAlert_727824TUIO015
+  3. Open the sketch.ino tab, delete the starter code, paste all of sketch.ino
+     from this folder.
+  4. Open the diagram.json tab, delete its contents, paste all of diagram.json
+     from this folder. If Wokwi flags any pin name in your account version,
+     rewire that one part using the table in README.md (pin names are shown
+     when you hover a pin) - the logic/code does not change.
+  5. Click the green Play (Start Simulation) button.
+  6. Run the 4 tests in README.md by clicking the HC-SR04 and moving its
+     distance slider. Open the Serial Monitor, copy the CSV lines, and keep
+     them as your Wokwi floodalert_log.csv (the committed floodalert_log.csv
+     in this folder is the host-side Python logic test, clearly labelled).
+  7. Click Save, then Share, copy the project URL, and paste it below:
+
+WOKWI PROJECT LINK (paste here after saving):
+  <paste your https://wokwi.com/projects/... link here>
+
+Screenshot to take while running (for D1 / report): circuit working in
+CRITICAL state (red LED + barrier down) with the Serial Monitor visible.
+Do not use screenshots/circuit_diagram.png from this repo as a Wokwi
+screenshot - it is a generated wiring schematic (see its caption).
